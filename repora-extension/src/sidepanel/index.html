@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Repora - Codebase GPS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app-container">
+    <!-- Extension Header -->
+    <header id="header-container">
+      <div class="header-top">
+        <div class="brand-wrapper">
+          <img src="../../assets/logo.svg" alt="Repora Logo" class="brand-logo" id="header-logo">
+          <div class="brand-info">
+            <h1 class="brand-title" id="header-repo-title">Repora</h1>
+            <p class="brand-subtitle" id="header-repo-subtitle">GPS for unfamiliar codebases</p>
+          </div>
+        </div>
+        <div class="header-actions">
+          <button class="btn-icon" id="btn-refresh" title="Refresh Analysis">🔄</button>
+          <a class="btn-icon" id="btn-github-link" href="https://github.com" target="_blank" title="Open on GitHub">↗️</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Navigation Tabs -->
+    <nav id="nav-container" style="display: none;">
+      <button class="nav-tab" data-tab="issue" id="tab-issue" style="display: none;">🎯 Issue</button>
+      <button class="nav-tab" data-tab="pr" id="tab-pr" style="display: none;">🔀 PR Impact</button>
+      <button class="nav-tab active" data-tab="overview" id="tab-overview">Overview</button>
+      <button class="nav-tab" data-tab="impact" id="tab-impact">Impact</button>
+      <button class="nav-tab" data-tab="dependencies" id="tab-dependencies">Dependencies</button>
+      <button class="nav-tab" data-tab="tests" id="tab-tests">Tests</button>
+      <button class="nav-tab" data-tab="architecture" id="tab-architecture">Architecture</button>
+      <button class="nav-tab" data-tab="start-here" id="tab-start-here">Start Here</button>
+      <button class="nav-tab" data-tab="find-code" id="tab-find-code">Find Code</button>
+      <button class="nav-tab" data-tab="workspace">Investigation</button>
+      <button class="nav-tab" data-tab="chat" id="tab-chat">Ask AI</button>
+    </nav>
+
+    <!-- Error Banner Notification -->
+    <div id="error-banner" role="alert" style="display: none; padding: 10px 14px; background-color: var(--danger-subtle); color: var(--danger); font-size: 12px; border-bottom: 1px solid #fecaca;">
+      <span id="error-banner-text">Error message</span>
+    </div>
+
+    <!-- Main View Dynamic Container -->
+    <main id="main-view">
+      <!-- Injected by JavaScript view renderers -->
+    </main>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

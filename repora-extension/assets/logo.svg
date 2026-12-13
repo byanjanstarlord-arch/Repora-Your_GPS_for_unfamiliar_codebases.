@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="reporaGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563eb" />
+      <stop offset="100%" stop-color="#1d4ed8" />
+    </linearGradient>
+    <linearGradient id="compassGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#2563eb" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Rounded Base Card -->
+  <rect x="8" y="8" width="112" height="112" rx="28" fill="url(#reporaGrad)" />
+  
+  <!-- Outer Subtle Ring -->
+  <circle cx="64" cy="64" r="42" fill="none" stroke="#ffffff" stroke-opacity="0.25" stroke-width="3" stroke-dasharray="4 4" />
+  <circle cx="64" cy="64" r="32" fill="none" stroke="#ffffff" stroke-opacity="0.3" stroke-width="2" />
+  
+  <!-- Code bracket left '<' -->
+  <path d="M38 52 L28 64 L38 76" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Code bracket right '>' -->
+  <path d="M90 52 L100 64 L90 76" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Compass North Needle -->
+  <polygon points="64,28 72,64 64,58" fill="#ffffff" />
+  <polygon points="64,28 56,64 64,58" fill="#e0e7ff" />
+
+  <!-- Compass South Needle -->
+  <polygon points="64,100 72,64 64,70" fill="#93c5fd" />
+  <polygon points="64,100 56,64 64,70" fill="#60a5fa" />
+
+  <!-- Center Pivot Circle -->
+  <circle cx="64" cy="64" r="6" fill="#1e3a8a" stroke="#ffffff" stroke-width="2.5" />
+</svg>
